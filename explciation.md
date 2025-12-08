@@ -1,6 +1,6 @@
 # 📚 KeyDetect - Documentation Technique Complète
 
-**Auteurs** : Nicolas HOEDENAEKEN, Théo MERTENS, Baris OZCELIK, Khassan AKTAMIROV
+**Auteurs** : Nicolas HOEDENAEKEN, Théo MERTENS, Baris OZCELIK, Khasan AKTAMIROV
 
 ---
 
